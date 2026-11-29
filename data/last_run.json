@@ -1,5 +1,5 @@
 {
- "started": "2026-11-29T08:23:27+00:00",
+ "started": "2026-11-29T16:20:27+00:00",
  "ingest": {
   "football-data": 43870,
   "fotmob-swiss": 4309,
@@ -10,18 +10,18 @@
   "sbr-nhl": 12705,
   "nhl-api": 5747,
   "sihf": "ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027",
-  "moneypuck": 128745675,
-  "nhl-boxscores-goalies": 13
+  "moneypuck": 128816361,
+  "nhl-boxscores-goalies": 0
  },
- "fd_fixture_odds": 3537,
+ "fd_fixture_odds": 3528,
  "espn_unmatched_teams": [],
- "espn_soccer_odds": 747,
+ "espn_soccer_odds": 600,
  "espn_nhl_odds": 8,
  "flashscore_live": {
-  "SUI2": "6 upcoming, 6 with odds, 0 unmatched",
-  "NL": "30 upcoming, 6 with odds, 0 unmatched"
+  "SUI2": "10 upcoming, 10 with odds, 0 unmatched",
+  "NL": "32 upcoming, 2 with odds, 0 unmatched"
  },
- "flashscore_live_rows": 156,
+ "flashscore_live_rows": 100,
  "flashscore_closing": {
   "SUI2": {
    "current": {
@@ -32,8 +32,8 @@
   },
   "NL": {
    "current": {
-    "events": 122,
-    "with_odds": 122,
+    "events": 117,
+    "with_odds": 117,
     "unmatched": 0
    }
   },
@@ -59,5 +59,5 @@
  "warnings": [
   "ingest sihf: ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027"
  ],
- "finished": "2026-11-29T08:28:19+00:00"
+ "finished": "2026-11-29T16:24:54+00:00"
 }
