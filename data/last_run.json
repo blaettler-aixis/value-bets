@@ -1,5 +1,5 @@
 {
- "started": "2026-12-01T16:23:10+00:00",
+ "started": "2026-12-02T08:15:40+00:00",
  "ingest": {
   "football-data": 43960,
   "fotmob-swiss": "ERROR: HTTPError: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=69&season=2026/2027",
@@ -8,20 +8,20 @@
    281
   ],
   "sbr-nhl": 12705,
-  "nhl-api": 5762,
+  "nhl-api": 5775,
   "sihf": "ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027",
   "moneypuck": 128860093,
-  "nhl-boxscores-goalies": 0
+  "nhl-boxscores-goalies": 9
  },
  "fd_fixture_odds": 468,
  "espn_unmatched_teams": [],
  "espn_soccer_odds": 763,
- "espn_nhl_odds": 48,
+ "espn_nhl_odds": 12,
  "flashscore_live": {
   "SUI2": "10 upcoming, 10 with odds, 0 unmatched",
-  "NL": "30 upcoming, 4 with odds, 0 unmatched"
+  "NL": "30 upcoming, 8 with odds, 0 unmatched"
  },
- "flashscore_live_rows": 140,
+ "flashscore_live_rows": 196,
  "flashscore_closing": {
   "SUI2": {
    "current": {
@@ -39,26 +39,26 @@
   },
   "NHL": {
    "current": {
-    "events": 129,
-    "with_odds": 129,
+    "events": 141,
+    "with_odds": 141,
     "unmatched": 0
    }
   }
  },
  "the_odds_api": "0 rows; ODDS_API_KEY not set",
- "injuries_nhl_espn": 100,
+ "injuries_nhl_espn": 102,
  "injuries_football_api": "0 rows; API_SPORTS_KEY not set",
- "starters_games": 50,
+ "starters_games": 51,
  "starters_unmatched": [],
- "starters_confirmed": 5,
- "leans_model": 1,
- "predictions": 192,
+ "starters_confirmed": 0,
+ "leans_model": 0,
+ "predictions": 201,
  "picks": 0,
- "recorded": 192,
+ "recorded": 201,
  "settled": 0,
  "warnings": [
   "ingest fotmob-swiss: ERROR: HTTPError: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=69&season=2026/2027",
   "ingest sihf: ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027"
  ],
- "finished": "2026-12-01T16:27:24+00:00"
+ "finished": "2026-12-02T08:20:11+00:00"
 }
