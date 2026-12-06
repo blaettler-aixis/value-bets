@@ -1,5 +1,5 @@
 {
- "started": "2026-12-06T08:19:11+00:00",
+ "started": "2026-12-06T16:18:40+00:00",
  "ingest": {
   "football-data": 43972,
   "fotmob-swiss": "ERROR: HTTPError: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=69&season=2026/2027",
@@ -10,23 +10,23 @@
   "sbr-nhl": 12705,
   "nhl-api": 5799,
   "sihf": "ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027",
-  "moneypuck": 129012567,
-  "nhl-boxscores-goalies": 12
+  "moneypuck": 129078145,
+  "nhl-boxscores-goalies": 0
  },
  "fd_fixture_odds": 3909,
  "espn_unmatched_teams": [],
- "espn_soccer_odds": 714,
+ "espn_soccer_odds": 595,
  "espn_nhl_odds": 24,
  "flashscore_live": {
-  "SUI2": "10 upcoming, 8 with odds, 0 unmatched",
-  "NL": "6 upcoming, 6 with odds, 0 unmatched"
+  "SUI2": "10 upcoming, 10 with odds, 0 unmatched",
+  "NL": "0 upcoming, 0 with odds, 0 unmatched"
  },
- "flashscore_live_rows": 168,
+ "flashscore_live_rows": 60,
  "flashscore_closing": {
   "SUI2": {
    "current": {
-    "events": 93,
-    "with_odds": 93,
+    "events": 97,
+    "with_odds": 97,
     "unmatched": 0
    }
   },
@@ -50,15 +50,15 @@
  "injuries_football_api": "0 rows; API_SPORTS_KEY not set",
  "starters_games": 51,
  "starters_unmatched": [],
- "starters_confirmed": 0,
- "leans_model": 2,
- "predictions": 186,
+ "starters_confirmed": 1,
+ "leans_model": 1,
+ "predictions": 185,
  "picks": 0,
- "recorded": 186,
+ "recorded": 185,
  "settled": 0,
  "warnings": [
   "ingest fotmob-swiss: ERROR: HTTPError: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=69&season=2026/2027",
   "ingest sihf: ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027"
  ],
- "finished": "2026-12-06T08:20:56+00:00"
+ "finished": "2026-12-06T16:19:56+00:00"
 }
