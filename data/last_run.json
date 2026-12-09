@@ -1,5 +1,5 @@
 {
- "started": "2026-12-08T16:16:45+00:00",
+ "started": "2026-12-09T08:21:43+00:00",
  "ingest": {
   "football-data": 44071,
   "fotmob-swiss": "ERROR: HTTPError: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=69&season=2026/2027",
@@ -8,15 +8,15 @@
    281
   ],
   "sbr-nhl": 12705,
-  "nhl-api": 5815,
+  "nhl-api": 5824,
   "sihf": "ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027",
   "moneypuck": 129132701,
-  "nhl-boxscores-goalies": 0
+  "nhl-boxscores-goalies": 10
  },
  "fd_fixture_odds": 972,
  "espn_unmatched_teams": [],
- "espn_soccer_odds": 651,
- "espn_nhl_odds": 40,
+ "espn_soccer_odds": 588,
+ "espn_nhl_odds": 12,
  "flashscore_live": {
   "SUI2": "10 upcoming, 10 with odds, 0 unmatched",
   "NL": "0 upcoming, 0 with odds, 0 unmatched"
@@ -39,26 +39,26 @@
   },
   "NHL": {
    "current": {
-    "events": 134,
-    "with_odds": 134,
+    "events": 136,
+    "with_odds": 136,
     "unmatched": 0
    }
   }
  },
  "the_odds_api": "0 rows; ODDS_API_KEY not set",
- "injuries_nhl_espn": 128,
+ "injuries_nhl_espn": 126,
  "injuries_football_api": "0 rows; API_SPORTS_KEY not set",
- "starters_games": 50,
+ "starters_games": 51,
  "starters_unmatched": [],
- "starters_confirmed": 3,
- "leans_model": 2,
- "predictions": 182,
+ "starters_confirmed": 1,
+ "leans_model": 1,
+ "predictions": 174,
  "picks": 1,
- "recorded": 182,
+ "recorded": 174,
  "settled": 0,
  "warnings": [
   "ingest fotmob-swiss: ERROR: HTTPError: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=69&season=2026/2027",
   "ingest sihf: ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027"
  ],
- "finished": "2026-12-08T16:18:13+00:00"
+ "finished": "2026-12-09T08:23:18+00:00"
 }
