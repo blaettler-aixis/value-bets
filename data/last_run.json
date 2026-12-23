@@ -1,5 +1,5 @@
 {
- "started": "2026-12-22T16:17:57+00:00",
+ "started": "2026-12-23T08:21:40+00:00",
  "ingest": {
   "football-data": 44277,
   "fotmob-swiss": "ERROR: HTTPError: 403 Client Error: Forbidden for url: https://www.fotmob.com/api/data/leagues?id=69&season=2026/2027",
@@ -8,20 +8,20 @@
    281
   ],
   "sbr-nhl": 12705,
-  "nhl-api": 5903,
+  "nhl-api": 5917,
   "sihf": "ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027",
   "moneypuck": 129699989,
   "nhl-boxscores-goalies": 0
  },
  "fd_fixture_odds": 54,
  "espn_unmatched_teams": [],
- "espn_soccer_odds": 245,
- "espn_nhl_odds": 44,
+ "espn_soccer_odds": 294,
+ "espn_nhl_odds": 0,
  "flashscore_live": {
   "SUI2": "0 upcoming, 0 with odds, 0 unmatched",
-  "NL": "24 upcoming, 24 with odds, 0 unmatched"
+  "NL": "14 upcoming, 14 with odds, 0 unmatched"
  },
- "flashscore_live_rows": 480,
+ "flashscore_live_rows": 280,
  "flashscore_closing": {
   "SUI2": {
    "current": {
@@ -32,33 +32,33 @@
   },
   "NL": {
    "current": {
-    "events": 130,
-    "with_odds": 130,
+    "events": 125,
+    "with_odds": 125,
     "unmatched": 0
    }
   },
   "NHL": {
    "current": {
-    "events": 137,
-    "with_odds": 137,
+    "events": 120,
+    "with_odds": 120,
     "unmatched": 0
    }
   }
  },
  "the_odds_api": "0 rows; ODDS_API_KEY not set",
- "injuries_nhl_espn": 109,
+ "injuries_nhl_espn": 113,
  "injuries_football_api": "0 rows; API_SPORTS_KEY not set",
  "starters_games": 36,
  "starters_unmatched": [],
- "starters_confirmed": 6,
- "leans_model": 3,
- "predictions": 80,
+ "starters_confirmed": 0,
+ "leans_model": 0,
+ "predictions": 90,
  "picks": 0,
- "recorded": 80,
+ "recorded": 90,
  "settled": 0,
  "warnings": [
   "ingest fotmob-swiss: ERROR: HTTPError: 403 Client Error: Forbidden for url: https://www.fotmob.com/api/data/leagues?id=69&season=2026/2027",
   "ingest sihf: ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027"
  ],
- "finished": "2026-12-22T16:20:25+00:00"
+ "finished": "2026-12-23T08:23:56+00:00"
 }
