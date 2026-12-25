@@ -1,5 +1,5 @@
 {
- "started": "2026-12-24T16:19:55+00:00",
+ "started": "2026-12-25T08:19:56+00:00",
  "ingest": {
   "football-data": 44277,
   "fotmob-swiss": "ERROR: HTTPError: 403 Client Error: Forbidden for url: https://www.fotmob.com/api/data/leagues?id=69&season=2026/2027",
@@ -8,7 +8,7 @@
    281
   ],
   "sbr-nhl": 12705,
-  "nhl-api": 5922,
+  "nhl-api": 5929,
   "sihf": "ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027",
   "moneypuck": 129759945,
   "nhl-boxscores-goalies": 0
@@ -48,17 +48,17 @@
  "the_odds_api": "0 rows; ODDS_API_KEY not set",
  "injuries_nhl_espn": 114,
  "injuries_football_api": "0 rows; API_SPORTS_KEY not set",
- "starters_games": 41,
+ "starters_games": 49,
  "starters_unmatched": [],
  "starters_confirmed": 0,
  "leans_model": 2,
- "predictions": 95,
+ "predictions": 103,
  "picks": 0,
- "recorded": 95,
+ "recorded": 103,
  "settled": 0,
  "warnings": [
   "ingest fotmob-swiss: ERROR: HTTPError: 403 Client Error: Forbidden for url: https://www.fotmob.com/api/data/leagues?id=69&season=2026/2027",
   "ingest sihf: ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027"
  ],
- "finished": "2026-12-24T16:21:39+00:00"
+ "finished": "2026-12-25T08:21:41+00:00"
 }
