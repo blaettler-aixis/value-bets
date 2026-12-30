@@ -1,5 +1,5 @@
 {
- "started": "2026-12-30T08:25:11+00:00",
+ "started": "2026-12-30T16:21:50+00:00",
  "ingest": {
   "football-data": 44309,
   "fotmob-swiss": "ERROR: HTTPError: 403 Client Error: Forbidden for url: https://www.fotmob.com/api/data/leagues?id=69&season=2026/2027",
@@ -10,13 +10,13 @@
   "sbr-nhl": 12705,
   "nhl-api": 5970,
   "sihf": "ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027",
-  "moneypuck": 129896579,
-  "nhl-boxscores-goalies": 11
+  "moneypuck": 129956895,
+  "nhl-boxscores-goalies": 0
  },
  "fd_fixture_odds": 912,
  "espn_unmatched_teams": [],
  "espn_soccer_odds": 595,
- "espn_nhl_odds": 20,
+ "espn_nhl_odds": 48,
  "flashscore_live": {
   "SUI2": "0 upcoming, 0 with odds, 0 unmatched",
   "NL": "34 upcoming, 14 with odds, 0 unmatched"
@@ -50,15 +50,15 @@
  "injuries_football_api": "0 rows; API_SPORTS_KEY not set",
  "starters_games": 53,
  "starters_unmatched": [],
- "starters_confirmed": 4,
- "leans_model": 1,
- "predictions": 156,
+ "starters_confirmed": 5,
+ "leans_model": 3,
+ "predictions": 159,
  "picks": 0,
- "recorded": 156,
+ "recorded": 159,
  "settled": 0,
  "warnings": [
   "ingest fotmob-swiss: ERROR: HTTPError: 403 Client Error: Forbidden for url: https://www.fotmob.com/api/data/leagues?id=69&season=2026/2027",
   "ingest sihf: ERROR: HTTPError: 403 Client Error: Forbidden for url: https://data.sihf.ch/statistic/api/cms/table?alias=results&searchQuery=1%2F%2F1&language=en&filterBy=Season%2CDate&filterQuery=2027%2F01.07.2026-30.06.2027"
  ],
- "finished": "2026-12-30T08:28:09+00:00"
+ "finished": "2026-12-30T16:24:54+00:00"
 }
